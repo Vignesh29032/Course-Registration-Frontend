@@ -1,0 +1,59 @@
+.common-btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.submit-btn {
+  padding: 12px 24px;
+  font-size: 10px;
+  background-color: green;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+body{
+  text-align: center;
+  justify-content: center;
+  margin-top: 50px
+}
+
+/* table design */
+.course-container {
+  padding: 20px;
+  text-align: center;
+}
+
+.course-table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+.course-table th,
+.course-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+.course-table th {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.course-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.course-table tr:hover {
+  background-color: #ddd;
+}
+.Enrolledcourse-container th{
+  background-color: blue;
+}
